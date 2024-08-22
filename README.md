@@ -58,4 +58,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## About the Author
 
-Recipo is Developed by [Aayush](https://x.com/dcaayushd)
+Recipo is Developed by [Aakash](https://aakashrajbanshi.com.np/)
