@@ -38,7 +38,7 @@ Recipo is a Free Flutter Recipe App that can help you prepare any food much fast
 
 **Step 1:**
 
-Download or clone this repo by using the link below: `git clone https://github.com/dcaayushd/CODSOFT-Recipe-App`
+Download or clone this repo by using the link below: `git clone https://github.com/aakashx58/recipe_app`
 
 **Step 2:**
 
