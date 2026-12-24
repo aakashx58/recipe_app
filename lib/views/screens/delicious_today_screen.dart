@@ -48,7 +48,7 @@ class DeliciousTodayScreenState extends State<DeliciousTodayScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColor.primary,
-        foregroundColor: Colors.white,
+        foregroundColor: AppColor.white,
         elevation: 0,
         centerTitle: true,
         title: const Text('Delicious Today',
@@ -68,9 +68,9 @@ class DeliciousTodayScreenState extends State<DeliciousTodayScreen> {
           Column(
             children: [
               Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                   color: AppColor.primary,
-                  borderRadius: const BorderRadius.only(
+                  borderRadius: BorderRadius.only(
                     bottomLeft: Radius.circular(30),
                     bottomRight: Radius.circular(30),
                   ),
@@ -122,8 +122,8 @@ class DeliciousTodayScreenState extends State<DeliciousTodayScreen> {
           ),
           if (isRefreshing)
             Container(
-              color: Colors.black.withOpacity(0.3),
-              child: Center(
+              color: AppColor.black.withValues(alpha: 0.3),
+              child: const Center(
                 child: CircularProgressIndicator(
                   color: AppColor.primary,
                 ),

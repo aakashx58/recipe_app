@@ -32,12 +32,13 @@ class DummySearchBar extends StatelessWidget {
                 child: Row(
                   children: [
                     SvgPicture.asset('assets/icons/search.svg',
-                        color: Colors.white, height: 18, width: 18),
+                        color: AppColor.white, height: 18, width: 18),
                     Container(
                       margin: const EdgeInsets.only(left: 10),
                       child: Text(
                         'What do you want to eat?',
-                        style: TextStyle(color: Colors.white.withOpacity(0.3)),
+                        style: TextStyle(
+                            color: AppColor.white.withValues(alpha: 0.3)),
                       ),
                     )
                   ],

@@ -61,7 +61,7 @@ class BookmarksScreenState extends State<BookmarksScreen> {
   void _openFilterModal() {
     showModalBottomSheet(
       context: context,
-      backgroundColor: Colors.white,
+      backgroundColor: AppColor.white,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.only(
           topLeft: Radius.circular(20),
@@ -101,7 +101,7 @@ class BookmarksScreenState extends State<BookmarksScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColor.primary,
-        foregroundColor: Colors.white,
+        foregroundColor: AppColor.white,
         centerTitle: true,
         elevation: 0,
         title: const Text('Bookmarks',
@@ -128,7 +128,7 @@ class BookmarksScreenState extends State<BookmarksScreen> {
                 stream: BookmarkService.bookmarksStream,
                 builder: (context, snapshot) {
                   if (isLoading) {
-                    return SliverFillRemaining(
+                    return const SliverFillRemaining(
                       child: Center(
                         child:
                             CircularProgressIndicator(color: AppColor.primary),
@@ -162,7 +162,7 @@ class BookmarksScreenState extends State<BookmarksScreen> {
                                 bottom: isLastItem ? 0 : 15,
                               ),
                               decoration: BoxDecoration(
-                                color: Colors.red,
+                                color: AppColor.red,
                                 borderRadius: BorderRadius.circular(10),
                               ),
                               alignment: Alignment.centerRight,
@@ -195,7 +195,7 @@ class BookmarksScreenState extends State<BookmarksScreen> {
             ],
           ),
           if (isRefreshing)
-            Positioned(
+            const Positioned(
               top: 0,
               left: 0,
               right: 0,
@@ -236,9 +236,9 @@ class SearchBarDelegate extends SliverPersistentHeaderDelegate {
       width: MediaQuery.of(context).size.width,
       height: 95,
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-      decoration: BoxDecoration(
+      decoration: const BoxDecoration(
         color: AppColor.primary,
-        borderRadius: const BorderRadius.only(
+        borderRadius: BorderRadius.only(
           bottomLeft: Radius.circular(30),
           bottomRight: Radius.circular(30),
         ),
@@ -265,7 +265,7 @@ class SearchBarDelegate extends SliverPersistentHeaderDelegate {
                       // Implement search functionality here
                     },
                     style: const TextStyle(
-                        color: Colors.white,
+                        color: AppColor.white,
                         fontSize: 16,
                         fontWeight: FontWeight.w400),
                     maxLines: 1,
@@ -273,7 +273,8 @@ class SearchBarDelegate extends SliverPersistentHeaderDelegate {
                     decoration: InputDecoration(
                       hintText: 'Search Your Bookmarks',
                       hintStyle:
-                          TextStyle(color: Colors.white.withOpacity(0.2)),
+                          TextStyle(
+                          color: AppColor.white.withValues(alpha: 0.2)),
                       prefixIconConstraints:
                           const BoxConstraints(maxHeight: 20),
                       contentPadding:
@@ -286,7 +287,7 @@ class SearchBarDelegate extends SliverPersistentHeaderDelegate {
                           'assets/icons/search.svg',
                           width: 20,
                           height: 20,
-                          color: Colors.white,
+                          color: AppColor.white,
                         ),
                       ),
                     ),

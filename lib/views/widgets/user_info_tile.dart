@@ -30,7 +30,7 @@ class UserInfoTile extends StatelessWidget {
             padding: const EdgeInsets.only(left: 20),
             child: Text(
               label,
-              style: TextStyle(
+              style: const TextStyle(
                 color: AppColor.primary,
                 fontSize: 12,
               ),

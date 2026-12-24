@@ -73,7 +73,7 @@ class PopularRecipeCardState extends State<PopularRecipeCard> {
       height: 8,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: _currentPage == index ? Colors.white : Colors.grey,
+        color: _currentPage == index ? AppColor.white : AppColor.grey,
       ),
     );
   }
@@ -108,7 +108,7 @@ class PopularRecipeCardState extends State<PopularRecipeCard> {
               child: const Text(
                 'Popular Now !!',
                 style: TextStyle(
-                    color: Colors.white,
+                    color: AppColor.white,
                     fontSize: 10,
                     fontWeight: FontWeight.w500),
               ),
@@ -125,7 +125,7 @@ class PopularRecipeCardState extends State<PopularRecipeCard> {
                     padding: const EdgeInsets.all(8),
                     decoration: BoxDecoration(
                       borderRadius: BorderRadius.circular(10),
-                      color: Colors.black.withOpacity(0.26),
+                      color: AppColor.black.withValues(alpha: 0.26),
                     ),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -135,7 +135,7 @@ class PopularRecipeCardState extends State<PopularRecipeCard> {
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
-                              color: Colors.white,
+                              color: AppColor.white,
                               fontSize: 14,
                               height: 150 / 100,
                               fontWeight: FontWeight.w600,
@@ -147,7 +147,7 @@ class PopularRecipeCardState extends State<PopularRecipeCard> {
                             children: [
                               SvgPicture.asset(
                                 'assets/icons/fire-filled.svg',
-                                color: Colors.white,
+                                color: AppColor.white,
                                 width: 12,
                                 height: 12,
                               ),
@@ -156,18 +156,18 @@ class PopularRecipeCardState extends State<PopularRecipeCard> {
                                 child: Text(
                                   recipe.calories,
                                   style: const TextStyle(
-                                      color: Colors.white, fontSize: 10),
+                                      color: AppColor.white, fontSize: 10),
                                 ),
                               ),
                               const SizedBox(width: 10),
                               const Icon(Icons.alarm,
-                                  size: 12, color: Colors.white),
+                                  size: 12, color: AppColor.white),
                               Container(
                                 margin: const EdgeInsets.only(left: 5),
                                 child: Text(
                                   recipe.time,
                                   style: const TextStyle(
-                                      color: Colors.white, fontSize: 10),
+                                      color: AppColor.white, fontSize: 10),
                                 ),
                               ),
                             ],

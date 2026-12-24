@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:recipo/views/utils/app_colors.dart';
 import '../../models/core/recipe.dart';
 
 class IngredientTile extends StatelessWidget {
@@ -10,10 +11,10 @@ class IngredientTile extends StatelessWidget {
     return Container(
       width: MediaQuery.of(context).size.width,
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 24),
-      decoration: BoxDecoration(
+      decoration: const BoxDecoration(
           border: Border(
               bottom: BorderSide(
-                  color: Colors.grey[350] ?? Colors.grey, width: 1))),
+                  color: AppColor.grey350, width: 1))),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
@@ -29,11 +30,11 @@ class IngredientTile extends StatelessWidget {
             flex: 3,
             child: Text(
               data.size,
-              style: TextStyle(
+              style: const TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.w700,
                   fontFamily: 'inter',
-                  color: Colors.grey[600]),
+                  color: AppColor.grey500),
             ),
           ),
         ],

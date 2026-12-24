@@ -66,7 +66,7 @@ class NewlyPostedScreenState extends State<NewlyPostedScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColor.primary,
-        foregroundColor: Colors.white,
+        foregroundColor: AppColor.white,
         centerTitle: true,
         elevation: 0,
         title: const Text(
@@ -78,7 +78,7 @@ class NewlyPostedScreenState extends State<NewlyPostedScreen> {
           ),
         ),
         leading: IconButton(
-          icon: const Icon(Icons.arrow_back_ios, color: Colors.white),
+          icon: const Icon(Icons.arrow_back_ios, color: AppColor.white),
           onPressed: () {
             Navigator.of(context).pop();
           },
@@ -108,7 +108,7 @@ class NewlyPostedScreenState extends State<NewlyPostedScreen> {
             },
           ),
           if (isRefreshing)
-            Center(
+            const Center(
               child: CircularProgressIndicator(
                 color: AppColor.primary,
               ),

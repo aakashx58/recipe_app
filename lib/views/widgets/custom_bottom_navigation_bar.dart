@@ -37,7 +37,7 @@ class CustomBottomNavigationBar extends StatelessWidget {
       onPressed: () => onItemTapped(index),
       icon: SvgPicture.asset(
         iconPath,
-        color: selectedIndex == index ? Colors.white : Colors.grey[500],
+        color: selectedIndex == index ? AppColor.white : AppColor.grey500,
         height: 30,
         width: 30,
       ),

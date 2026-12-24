@@ -2,6 +2,7 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:recipo/views/utils/app_colors.dart';
 import '../../models/core/recipe.dart';
 
 import '../screens/recipe_detail_screen.dart';
@@ -24,7 +25,7 @@ class FeaturedRecipeCard extends StatelessWidget {
         alignment: Alignment.bottomCenter,
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 15),
         decoration: BoxDecoration(
-          color: Colors.grey,
+          color: AppColor.grey,
           borderRadius: BorderRadius.circular(10),
           image: DecorationImage(
             image: AssetImage(data.photo),
@@ -40,7 +41,7 @@ class FeaturedRecipeCard extends StatelessWidget {
               padding: const EdgeInsets.all(8),
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(5),
-                color: Colors.black.withOpacity(0.26),
+                color: AppColor.black.withValues(alpha: 0.26),
               ),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -51,7 +52,7 @@ class FeaturedRecipeCard extends StatelessWidget {
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                        color: Colors.white,
+                        color: AppColor.white,
                         fontSize: 14,
                         height: 150 / 100,
                         fontWeight: FontWeight.w600,
@@ -64,7 +65,7 @@ class FeaturedRecipeCard extends StatelessWidget {
                       children: [
                         SvgPicture.asset(
                           'assets/icons/fire-filled.svg',
-                          color: Colors.white,
+                          color: AppColor.white,
                           width: 12,
                           height: 12,
                         ),
@@ -72,16 +73,19 @@ class FeaturedRecipeCard extends StatelessWidget {
                           margin: const EdgeInsets.only(left: 5),
                           child: Text(
                             data.calories,
-                            style: const TextStyle(color: Colors.white, fontSize: 10),
+                            style: const TextStyle(
+                                color: AppColor.white, fontSize: 10),
                           ),
                         ),
                         const SizedBox(width: 10),
-                        const Icon(Icons.alarm, size: 12, color: Colors.white),
+                        const Icon(Icons.alarm,
+                            size: 12, color: AppColor.white),
                         Container(
                           margin: const EdgeInsets.only(left: 5),
                           child: Text(
                             data.time,
-                            style: const TextStyle(color: Colors.white, fontSize: 10),
+                            style: const TextStyle(
+                                color: AppColor.white, fontSize: 10),
                           ),
                         ),
                       ],

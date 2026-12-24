@@ -43,7 +43,7 @@ class ExploreScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColor.primary,
-        foregroundColor: Colors.white,
+        foregroundColor: AppColor.white,
         elevation: 0,
         centerTitle: true,
         title: const Text('Explore Recipe',
@@ -59,7 +59,7 @@ class ExploreScreen extends StatelessWidget {
                   builder: (context) => const SearchScreen()));
             },
             icon: SvgPicture.asset('assets/icons/search.svg',
-                color: Colors.white),
+                color: AppColor.white),
           ),
         ],
         systemOverlayStyle: SystemUiOverlayStyle.light,
@@ -74,9 +74,9 @@ class ExploreScreen extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
             width: MediaQuery.of(context).size.width,
             height: 245,
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               color: AppColor.primary,
-              borderRadius: const BorderRadius.only(
+              borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(30),
                 bottomRight: Radius.circular(30),
               ),
@@ -135,7 +135,7 @@ class ExploreScreen extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 16),
                 child: const Text(
                   'Delightful treats to brighten your day!',
-                  style: TextStyle(color: Colors.grey),
+                  style: TextStyle(color: AppColor.grey),
                 ),
               ),
               // Content

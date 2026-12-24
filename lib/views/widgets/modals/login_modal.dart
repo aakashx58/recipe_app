@@ -17,7 +17,7 @@ class LoginModal extends StatelessWidget {
           height: MediaQuery.of(context).size.height * 85 / 100,
           padding: const EdgeInsets.only(left: 16, right: 16, bottom: 32, top: 16),
           decoration: const BoxDecoration(
-              color: Colors.white,
+              color: AppColor.white,
               borderRadius: BorderRadius.only(
                   topLeft: Radius.circular(20), topRight: Radius.circular(20))),
           child: ListView(
@@ -33,7 +33,7 @@ class LoginModal extends StatelessWidget {
                   margin: const EdgeInsets.only(bottom: 20),
                   height: 6,
                   decoration: BoxDecoration(
-                      color: Colors.grey[300],
+                      color: AppColor.grey300,
                       borderRadius: BorderRadius.circular(20)),
                 ),
               ),
@@ -43,7 +43,7 @@ class LoginModal extends StatelessWidget {
                 child: const Text(
                   'Login',
                   style: TextStyle(
-                      color: Colors.black,
+                      color: AppColor.black,
                       fontSize: 22,
                       fontWeight: FontWeight.w700,
                       fontFamily: 'inter'),
@@ -72,7 +72,7 @@ class LoginModal extends StatelessWidget {
                         borderRadius: BorderRadius.circular(10)),
                     backgroundColor: AppColor.primarySoft,
                   ),
-                  child: Text('Login',
+                  child: const Text('Login',
                       style: TextStyle(
                           color: AppColor.secondary,
                           fontSize: 16,
@@ -83,12 +83,12 @@ class LoginModal extends StatelessWidget {
               TextButton(
                 onPressed: () {},
                 style: TextButton.styleFrom(
-                  foregroundColor: Colors.white,
+                  foregroundColor: AppColor.white,
                 ),
                 child: RichText(
-                  text: TextSpan(
+                  text: const TextSpan(
                     text: 'Forgot your password? ',
-                    style: const TextStyle(color: Colors.grey),
+                    style: TextStyle(color: AppColor.grey),
                     children: [
                       TextSpan(
                           style: TextStyle(

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../../models/core/recipe.dart';
 import '../screens/recipe_detail_screen.dart';
+import '../../views/utils/app_colors.dart';
 
 class RecommendationRecipeCard extends StatelessWidget {
   final Recipe data;
@@ -27,7 +28,7 @@ class RecommendationRecipeCard extends StatelessWidget {
               width: 180,
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(10),
-                color: Colors.blueGrey,
+                color: AppColor.blueGrey,
                 image: DecorationImage(
                   image: AssetImage(data.photo),
                   fit: BoxFit.cover,
@@ -44,7 +45,7 @@ class RecommendationRecipeCard extends StatelessWidget {
                   fontSize: 14,
                   fontWeight: FontWeight.w600,
                   fontFamily: 'inter',
-                  color: useWhiteText ? Colors.white : Colors.black,
+                  color: useWhiteText ? AppColor.white : AppColor.black,
                 ),
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
@@ -55,7 +56,7 @@ class RecommendationRecipeCard extends StatelessWidget {
               children: [
                 SvgPicture.asset(
                   'assets/icons/fire-filled.svg',
-                  color: useWhiteText ? Colors.white : Colors.black,
+                  color: useWhiteText ? AppColor.white : AppColor.black,
                   width: 12,
                   height: 12,
                 ),
@@ -65,7 +66,7 @@ class RecommendationRecipeCard extends StatelessWidget {
                     data.calories,
                     style: TextStyle(
                       fontSize: 10,
-                      color: useWhiteText ? Colors.white : Colors.black,
+                      color: useWhiteText ? AppColor.white : AppColor.black,
                     ),
                   ),
                 ),
@@ -75,7 +76,7 @@ class RecommendationRecipeCard extends StatelessWidget {
                 Icon(
                   Icons.alarm,
                   size: 12,
-                  color: useWhiteText ? Colors.white : Colors.black,
+                  color: useWhiteText ? AppColor.white : AppColor.black,
                 ),
                 Container(
                   margin: const EdgeInsets.only(left: 5),
@@ -83,7 +84,7 @@ class RecommendationRecipeCard extends StatelessWidget {
                     data.time,
                     style: TextStyle(
                       fontSize: 10,
-                      color: useWhiteText ? Colors.white : Colors.black,
+                      color: useWhiteText ? AppColor.white : AppColor.black,
                     ),
                   ),
                 ),
