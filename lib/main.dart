@@ -1,13 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import '../../views/screens/screen_switcher.dart';
+import '../../views/screens/splash_screen.dart';
+import '../../views/utils/app_colors.dart';
 
 void main() {
   SystemChrome.setSystemUIOverlayStyle(
     const SystemUiOverlayStyle(
-      systemNavigationBarColor: Colors.black,
+      systemNavigationBarColor: AppColor.black,
       systemNavigationBarIconBrightness: Brightness.light,
-      statusBarColor: Colors.transparent,
+      statusBarColor: AppColor.transparent,
       statusBarIconBrightness: Brightness.light,
     ),
   );
@@ -23,9 +24,9 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         fontFamily: 'Open Sans',
-        scaffoldBackgroundColor: Colors.white,
+        scaffoldBackgroundColor: AppColor.white,
       ),
-      home: const ScreenSwitcher(),
+      home: const SplashScreen(),
     );
   }
 }

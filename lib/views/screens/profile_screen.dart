@@ -128,7 +128,8 @@ class ProfileScreenState extends State<ProfileScreen> {
           message,
           textAlign: TextAlign.center,
           style:
-              TextStyle(color: AppColor.primary, fontWeight: FontWeight.bold),
+              const TextStyle(
+              color: AppColor.primary, fontWeight: FontWeight.bold),
         ),
         backgroundColor: AppColor.secondary,
       ),
@@ -139,14 +140,14 @@ class ProfileScreenState extends State<ProfileScreen> {
   Widget build(BuildContext context) {
     return TextSelectionTheme(
       data: TextSelectionThemeData(
-        selectionColor: AppColor.primary.withOpacity(0.3),
+        selectionColor: AppColor.primary.withValues(alpha: 0.3),
         cursorColor: AppColor.primary,
         selectionHandleColor: AppColor.primary,
       ),
       child: Scaffold(
         appBar: AppBar(
           backgroundColor: AppColor.primary,
-          foregroundColor: Colors.white,
+          foregroundColor: AppColor.white,
           elevation: 0,
           centerTitle: true,
           title: const Text('My Profile',
@@ -155,7 +156,7 @@ class ProfileScreenState extends State<ProfileScreen> {
                   fontWeight: FontWeight.w400,
                   fontSize: 16)),
           leading: IconButton(
-            icon: const Icon(Icons.arrow_back_ios, color: Colors.white),
+            icon: const Icon(Icons.arrow_back_ios, color: AppColor.white),
             onPressed: () {
               Navigator.of(context).pop();
             },
@@ -172,7 +173,7 @@ class ProfileScreenState extends State<ProfileScreen> {
                 });
               },
               style: TextButton.styleFrom(
-                foregroundColor: Colors.white,
+                foregroundColor: AppColor.white,
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(100),
                 ),
@@ -180,7 +181,7 @@ class ProfileScreenState extends State<ProfileScreen> {
               child: Text(
                 _isEditing ? 'Save' : 'Edit',
                 style: const TextStyle(
-                    color: Colors.white,
+                    color: AppColor.white,
                     fontSize: 14,
                     fontWeight: FontWeight.w600),
               ),
@@ -207,9 +208,9 @@ class ProfileScreenState extends State<ProfileScreen> {
             children: [
               // Profile Picture Wrapper
               Container(
-                decoration: BoxDecoration(
+                decoration: const BoxDecoration(
                   color: AppColor.primary,
-                  borderRadius: const BorderRadius.only(
+                  borderRadius: BorderRadius.only(
                     bottomLeft: Radius.circular(30),
                     bottomRight: Radius.circular(30),
                   ),
@@ -226,7 +227,7 @@ class ProfileScreenState extends State<ProfileScreen> {
                         height: 130,
                         margin: const EdgeInsets.only(bottom: 15),
                         decoration: BoxDecoration(
-                          color: Colors.grey,
+                          color: AppColor.grey,
                           borderRadius: BorderRadius.circular(100),
                           image: DecorationImage(
                             image: _getImageProvider(),
@@ -245,14 +246,15 @@ class ProfileScreenState extends State<ProfileScreen> {
                         children: [
                           const Text(
                             'Change Profile Picture',
-                            style: TextStyle(
+                            // ignore: unnecessary_const
+                            style: const TextStyle(
                                 fontFamily: 'inter',
                                 fontWeight: FontWeight.w600,
-                                color: Colors.white),
+                                color: AppColor.white),
                           ),
                           const SizedBox(width: 8),
                           SvgPicture.asset('assets/icons/camera.svg',
-                              color: Colors.white),
+                              color: AppColor.white),
                         ],
                       )
                     ],
@@ -291,8 +293,8 @@ class ProfileScreenState extends State<ProfileScreen> {
                                   fontWeight: FontWeight.w500,
                                   fontFamily: 'inter',
                                   color: _email.isEmpty
-                                      ? Colors.grey
-                                      : Colors.black,
+                                      ? AppColor.grey
+                                      : AppColor.black,
                                 ),
                               ),
                             ),
@@ -321,14 +323,14 @@ class ProfileScreenState extends State<ProfileScreen> {
                                   fontWeight: FontWeight.w500,
                                   fontFamily: 'inter',
                                   color: _email.isEmpty
-                                      ? Colors.grey
-                                      : Colors.black,
+                                      ? AppColor.grey
+                                      : AppColor.black,
                                 ),
                               ),
                             ),
                           ),
-                    UserInfoTile(
-                      margin: const EdgeInsets.only(bottom: 16),
+                    const UserInfoTile(
+                      margin: EdgeInsets.only(bottom: 16),
                       label: 'Subscription Type',
                       value: 'Premium Subscription',
                       valueBackground: AppColor.secondary,

@@ -32,7 +32,7 @@ class CustomTextField extends StatelessWidget {
             padding: const EdgeInsets.only(left: 8),
             child: Text(
               title,
-              style: const TextStyle(color: Colors.grey, fontSize: 14),
+              style: const TextStyle(color: AppColor.grey, fontSize: 14),
             ),
           ),
           Container(
@@ -49,7 +49,8 @@ class CustomTextField extends StatelessWidget {
               obscureText: obsecureText,
               decoration: InputDecoration(
                 hintText: hint,
-                hintStyle: TextStyle(fontSize: 14, color: Colors.grey[400]),
+                hintStyle:
+                    const TextStyle(fontSize: 14, color: AppColor.grey400),
                 contentPadding: const EdgeInsets.only(left: 16),
                 border: InputBorder.none,
               ),

@@ -65,8 +65,8 @@ class HomeScreenState extends State<HomeScreen> {
   void _showOverlay(BuildContext context) {
     _overlayEntry = OverlayEntry(
       builder: (context) => Container(
-        color: Colors.black.withOpacity(0.3),
-        child: Center(
+        color: AppColor.black.withValues(alpha: 0.3),
+        child: const Center(
           child: CircularProgressIndicator(
             valueColor: AlwaysStoppedAnimation<Color>(AppColor.primary),
           ),
@@ -147,9 +147,9 @@ class HomeScreenState extends State<HomeScreen> {
         children: [
           Container(
             height: 280,
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               color: AppColor.primary,
-              borderRadius: const BorderRadius.only(
+              borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(30),
                 bottomRight: Radius.circular(30),
               ),
@@ -159,7 +159,7 @@ class HomeScreenState extends State<HomeScreen> {
             children: [
               // Fixed section
               Container(
-                color: Colors.transparent,
+                color: AppColor.transparent,
                 child: Column(
                   children: [
                     DummySearchBar(
@@ -194,7 +194,7 @@ class HomeScreenState extends State<HomeScreen> {
                             const Text(
                               'Delicious Today',
                               style: TextStyle(
-                                color: Colors.white,
+                                color: AppColor.white,
                                 fontSize: 16,
                                 fontWeight: FontWeight.w600,
                                 fontFamily: 'inter',
@@ -210,7 +210,7 @@ class HomeScreenState extends State<HomeScreen> {
                                 );
                               },
                               style: TextButton.styleFrom(
-                                  foregroundColor: Colors.white,
+                                  foregroundColor: AppColor.white,
                                   textStyle: const TextStyle(
                                       fontWeight: FontWeight.w400,
                                       fontSize: 14)),
@@ -246,7 +246,7 @@ class HomeScreenState extends State<HomeScreen> {
                                   const EdgeInsets.symmetric(horizontal: 16),
                               child: const Text(
                                 'Today recommendation based on your taste...',
-                                style: TextStyle(color: Colors.grey),
+                                style: TextStyle(color: AppColor.grey),
                               ),
                             ),
                             SizedBox(
@@ -297,7 +297,7 @@ class HomeScreenState extends State<HomeScreen> {
                                     );
                                   },
                                   style: TextButton.styleFrom(
-                                      foregroundColor: Colors.black,
+                                      foregroundColor: AppColor.black,
                                       textStyle: const TextStyle(
                                           fontWeight: FontWeight.w400,
                                           fontSize: 14)),

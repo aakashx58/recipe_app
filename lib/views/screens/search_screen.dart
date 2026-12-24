@@ -73,7 +73,7 @@ class SearchScreenState extends State<SearchScreen> {
   void _openFilterModal() {
     showModalBottomSheet(
       context: context,
-      backgroundColor: Colors.white,
+      backgroundColor: AppColor.white,
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.only(
           topLeft: Radius.circular(20),
@@ -132,7 +132,7 @@ class SearchScreenState extends State<SearchScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: AppColor.primary,
-        foregroundColor: Colors.white,
+        foregroundColor: AppColor.white,
         elevation: 0,
         centerTitle: true,
         title: const Text(
@@ -144,7 +144,7 @@ class SearchScreenState extends State<SearchScreen> {
           ),
         ),
         leading: IconButton(
-          icon: const Icon(Icons.arrow_back_ios, color: Colors.white),
+          icon: const Icon(Icons.arrow_back_ios, color: AppColor.white),
           onPressed: () {
             Navigator.of(context).pop();
           },
@@ -160,9 +160,9 @@ class SearchScreenState extends State<SearchScreen> {
           Container(
             width: MediaQuery.of(context).size.width,
             height: 145,
-            decoration: BoxDecoration(
+            decoration: const BoxDecoration(
               color: AppColor.primary,
-              borderRadius: const BorderRadius.only(
+              borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(30),
                 bottomRight: Radius.circular(30),
               ),
@@ -195,7 +195,7 @@ class SearchScreenState extends State<SearchScreen> {
                               _updateSearchResults();
                             },
                             style: const TextStyle(
-                              color: Colors.white,
+                              color: AppColor.white,
                               fontSize: 16,
                               fontWeight: FontWeight.w400,
                             ),
@@ -204,7 +204,7 @@ class SearchScreenState extends State<SearchScreen> {
                             decoration: InputDecoration(
                               hintText: 'What do you want to eat?',
                               hintStyle: TextStyle(
-                                color: Colors.white.withOpacity(0.2),
+                                color: AppColor.white.withValues(alpha: 0.2),
                               ),
                               prefixIconConstraints:
                                   const BoxConstraints(maxHeight: 20),
@@ -221,7 +221,7 @@ class SearchScreenState extends State<SearchScreen> {
                                   'assets/icons/search.svg',
                                   width: 20,
                                   height: 20,
-                                  color: Colors.white,
+                                  color: AppColor.white,
                                 ),
                               ),
                             ),
@@ -282,7 +282,8 @@ class SearchScreenState extends State<SearchScreen> {
                   margin: const EdgeInsets.only(bottom: 15),
                   child: const Text(
                     'Search results:',
-                    style: TextStyle(color: Colors.grey, fontSize: 12),
+                    // ignore: unnecessary_const
+                    style: const TextStyle(color: AppColor.grey, fontSize: 12),
                   ),
                 ),
                 ListView.separated(
@@ -326,9 +327,9 @@ class SearchScreenState extends State<SearchScreen> {
           style: OutlinedButton.styleFrom(
             backgroundColor: selectedCategory == keyword
                 ? AppColor.secondary
-                : Colors.transparent,
+                : AppColor.transparent,
             side: BorderSide(
-              color: Colors.white.withOpacity(0.15),
+              color: AppColor.white.withValues(alpha: 0.15),
               width: 1,
             ),
           ),
@@ -337,7 +338,7 @@ class SearchScreenState extends State<SearchScreen> {
             style: TextStyle(
               color: selectedCategory == keyword
                   ? AppColor.primary
-                  : Colors.white.withOpacity(0.7),
+                  : AppColor.white.withValues(alpha: 0.7),
               fontWeight: FontWeight.w400,
             ),
           ),

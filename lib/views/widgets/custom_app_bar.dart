@@ -23,7 +23,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
   Widget build(BuildContext context) {
     return AppBar(
       backgroundColor: AppColor.primary,
-      foregroundColor: Colors.white,
+      foregroundColor: AppColor.white,
       title: title,
       centerTitle: true,
       elevation: 0,
@@ -39,7 +39,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
                 height: 32,
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(100),
-                  color: Colors.white,
+                  color: AppColor.white,
                   image:
                       DecorationImage(image: profilePhoto!, fit: BoxFit.cover),
                 ),

@@ -32,7 +32,7 @@ class RecipeTile extends StatelessWidget {
               height: 70,
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(5),
-                color: Colors.blueGrey,
+                color: AppColor.blueGrey,
                 image: DecorationImage(
                     image: AssetImage(data.photo), fit: BoxFit.cover),
               ),
@@ -60,7 +60,7 @@ class RecipeTile extends StatelessWidget {
                       children: [
                         SvgPicture.asset(
                           'assets/icons/fire-filled.svg',
-                          color: Colors.black,
+                          color: AppColor.black,
                           width: 12,
                           height: 12,
                         ),
@@ -77,7 +77,7 @@ class RecipeTile extends StatelessWidget {
                         const Icon(
                           Icons.alarm,
                           size: 14,
-                          color: Colors.black,
+                          color: AppColor.black,
                         ),
                         Container(
                           margin: const EdgeInsets.only(left: 5),

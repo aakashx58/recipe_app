@@ -42,7 +42,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
     });
   }
 
-  Color appBarColor = Colors.transparent;
+  Color appBarColor = AppColor.transparent;
   String appBarTitle = '';
   changeAppBarColor(ScrollController scrollController) {
     if (scrollController.position.hasPixels) {
@@ -54,13 +54,13 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
       }
       if (scrollController.position.pixels <= 2.0) {
         setState(() {
-          appBarColor = Colors.transparent;
+          appBarColor = AppColor.transparent;
           appBarTitle = '';
         });
       }
     } else {
       setState(() {
-        appBarColor = Colors.transparent;
+        appBarColor = AppColor.transparent;
         appBarTitle = '';
       });
     }
@@ -91,8 +91,8 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
           color: appBarColor,
           duration: const Duration(milliseconds: 200),
           child: AppBar(
-            foregroundColor: Colors.white,
-            backgroundColor: Colors.transparent,
+            foregroundColor: AppColor.white,
+            backgroundColor: AppColor.transparent,
             elevation: 0,
             centerTitle: true,
             title: Text(appBarTitle,
@@ -101,7 +101,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                     fontWeight: FontWeight.w400,
                     fontSize: 16)),
             leading: IconButton(
-              icon: const Icon(Icons.arrow_back_ios, color: Colors.white),
+              icon: const Icon(Icons.arrow_back_ios, color: AppColor.white),
               onPressed: () {
                 Navigator.of(context).pop();
               },
@@ -118,8 +118,8 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                   isBookmarked
                       ? 'assets/icons/bookmark-filled.svg'
                       : 'assets/icons/bookmark.svg',
-                  // color: Colors.white,
-                  color: isBookmarked ? AppColor.secondary : Colors.white,
+                  // color: AppColor.white,
+                  color: isBookmarked ? AppColor.secondary : AppColor.white,
                 ),
               ),
             ],
@@ -138,7 +138,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
               builder: (BuildContext context) {
                 return Container(
                   padding: const EdgeInsets.all(20),
-                  color: Colors.white,
+                  color: AppColor.white,
                   child: Wrap(
                     children: [
                       SizedBox(
@@ -165,8 +165,8 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                                         Navigator.of(context).pop();
                                       },
                                       style: TextButton.styleFrom(
-                                        foregroundColor: Colors.white,
-                                        backgroundColor: Colors.red[700],
+                                        foregroundColor: AppColor.white,
+                                        backgroundColor: AppColor.red700,
                                       ),
                                       child: const Text('Cancel'),
                                     ),
@@ -178,7 +178,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                                         // Handle the post review action here
                                       },
                                       style: ElevatedButton.styleFrom(
-                                        foregroundColor: Colors.white,
+                                        foregroundColor: AppColor.white,
                                         backgroundColor: AppColor.primary,
                                       ),
                                       child: const Text('Post Review'),
@@ -199,7 +199,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
           backgroundColor: AppColor.primary,
           child: const Icon(
             Icons.edit,
-            color: Colors.white,
+            color: AppColor.white,
           ),
         ),
       ),
@@ -255,7 +255,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                   children: [
                     SvgPicture.asset(
                       'assets/icons/fire-filled.svg',
-                      color: Colors.white,
+                      color: AppColor.white,
                       width: 16,
                       height: 16,
                     ),
@@ -264,19 +264,19 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                       child: Text(
                         widget.data.calories,
                         style: const TextStyle(
-                          color: Colors.white,
+                          color: AppColor.white,
                           fontSize: 12,
                         ),
                       ),
                     ),
                     const SizedBox(width: 10),
-                    const Icon(Icons.alarm, size: 16, color: Colors.white),
+                    const Icon(Icons.alarm, size: 16, color: AppColor.white),
                     Container(
                       margin: const EdgeInsets.only(left: 5),
                       child: Text(
                         widget.data.time,
                         style: const TextStyle(
-                          color: Colors.white,
+                          color: AppColor.white,
                           fontSize: 12,
                         ),
                       ),
@@ -289,7 +289,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                   child: Text(
                     widget.data.title,
                     style: const TextStyle(
-                        color: Colors.white,
+                        color: AppColor.white,
                         fontSize: 18,
                         fontWeight: FontWeight.w600,
                         fontFamily: 'inter'),
@@ -299,7 +299,7 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                 Text(
                   widget.data.description,
                   style: TextStyle(
-                      color: Colors.white.withOpacity(0.9),
+                      color: AppColor.white.withValues(alpha: 0.9),
                       fontSize: 14,
                       height: 150 / 100),
                 ),
@@ -318,14 +318,14 @@ class RecipeDetailScreenState extends State<RecipeDetailScreen>
                   _tabController.index = index;
                 });
               },
-              // labelColor: Colors.black,
+              // labelColor: AppColor.black,
 
               labelColor: AppColor.primary,
 
-              unselectedLabelColor: Colors.black.withOpacity(0.6),
+              unselectedLabelColor: AppColor.black.withValues(alpha: 0.6),
               labelStyle: const TextStyle(
                   fontFamily: 'inter', fontWeight: FontWeight.w500),
-              // indicatorColor: Colors.black,
+              // indicatorColor: AppColor.black,
               indicatorColor: AppColor.primary,
               tabs: const [
                 Tab(

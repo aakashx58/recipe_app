@@ -32,7 +32,7 @@ class SearchFilterModalState extends State<SearchFilterModal> {
           decoration: BoxDecoration(
             borderRadius: const BorderRadius.only(
                 topLeft: Radius.circular(20), topRight: Radius.circular(20)),
-            color: AppColor.secondary.withOpacity(.9),
+            color: AppColor.secondary.withValues(alpha: .9),
           ),
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -47,18 +47,18 @@ class SearchFilterModalState extends State<SearchFilterModal> {
                 },
                 child: Container(
                   height: 60,
-                  color: Colors.transparent,
+                  color: AppColor.transparent,
                   alignment: Alignment.center,
                   padding: const EdgeInsets.symmetric(horizontal: 16),
                   child: const Text(
                     'Reset',
                     style: TextStyle(
-                      color: Colors.grey,
+                      color: AppColor.grey,
                     ),
                   ),
                 ),
               ),
-              Text(
+              const Text(
                 'Sort By',
                 style: TextStyle(
                   fontSize: 14,
@@ -73,13 +73,13 @@ class SearchFilterModalState extends State<SearchFilterModal> {
                 },
                 child: Container(
                   height: 60,
-                  color: Colors.transparent,
+                  color: AppColor.transparent,
                   alignment: Alignment.center,
                   padding: const EdgeInsets.symmetric(horizontal: 16),
                   child: const Text(
                     'Cancel',
                     style: TextStyle(
-                      color: Colors.red,
+                      color: AppColor.red,
                     ),
                   ),
                 ),
@@ -102,13 +102,13 @@ class SearchFilterModalState extends State<SearchFilterModal> {
         color: AppColor.whiteSoft,
         border: Border(
           bottom: BorderSide(
-            color: AppColor.primary.withOpacity(.1),
+            color: AppColor.primary.withValues(alpha: .1),
           ),
         ),
       ),
       child: ListTileTheme(
         selectedColor: AppColor.primary,
-        textColor: Colors.grey,
+        textColor: AppColor.grey,
         child: ListTile(
           selected: selectedSortBy == sortBy,
           onTap: () {
@@ -124,7 +124,7 @@ class SearchFilterModalState extends State<SearchFilterModal> {
               style: TextStyle(
                 fontWeight: FontWeight.w600,
                 color:
-                    selectedSortBy == sortBy ? AppColor.primary : Colors.grey,
+                    selectedSortBy == sortBy ? AppColor.primary : AppColor.grey,
               ),
             ),
           ),

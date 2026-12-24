@@ -2,6 +2,25 @@
 
 Recipo is a Free Flutter Recipe App that can help you prepare any food much faster. You just need to search and start cooking.
 
+## 📦 Project Versions
+
+The project was developed and tested against the following toolchain versions:
+
+| Component | Version |
+|-----------|---------|
+| Flutter SDK | `3.50.3` |
+| Dart SDK | `3.14.3` |
+| DevTools | `2.61.0` |
+| Java (JDK) | `17` |
+| Gradle | `9.5.0` |
+| Android Gradle Plugin (AGP) | `9.3.1` |
+| Kotlin Gradle Plugin | `2.4.20` |
+| Compile SDK | `36` |
+| Target SDK | `36` |
+| Minimum SDK | `24` |
+
+> These versions are required to build the project successfully. Older versions (e.g., Gradle 7.x, AGP 7.x, Kotlin 1.7.x) will fail with Kotlin language-version errors.
+
 ## What's Inside
 
 - Welcome Page
@@ -38,15 +57,29 @@ Recipo is a Free Flutter Recipe App that can help you prepare any food much fast
 
 **Step 1:**
 
-Download or clone this repo by using the link below: `git clone https://github.com/aakashx58/recipe_app`
+Download or clone this repo by using the link below:
+```
+git clone https://github.com/aakashx58/recipe_app
+```
 
 **Step 2:**
 
-Go to project root and execute the following command in console to get the required dependencies: `flutter pub get`
+Go to project root and execute the following command in console to get the required dependencies:
+```
+flutter pub get
+```
 
 **Step 3:**
 
-You can run this project by using this command: `flutter run`
+You can run this project by using this command:
+```
+flutter run
+```
+
+Or build a debug APK:
+```
+flutter build apk --debug
+```
 
 ## License
 

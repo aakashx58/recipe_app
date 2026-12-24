@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../views/utils/app_colors.dart';
 
 class CategoryCard extends StatelessWidget {
   final String title;
@@ -28,12 +29,13 @@ class CategoryCard extends StatelessWidget {
           height: 60,
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: const Color(0xFF062D2B).withOpacity(0.40),
+            color: const Color(0xFF062D2B).withValues(alpha: 0.40),
           ),
           child: Text(
             title,
-            style: const TextStyle(
-                color: Colors.white,
+            // ignore: prefer_const_constructors
+            style: TextStyle(
+                color: AppColor.white,
                 fontSize: 16,
                 fontWeight: FontWeight.w700,
                 fontFamily: 'inter'),

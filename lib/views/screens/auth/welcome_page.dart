@@ -41,10 +41,10 @@ class WelcomeScreen extends StatelessWidget {
                                 fontFamily: 'inter',
                                 fontWeight: FontWeight.w700,
                                 fontSize: 32,
-                                color: Colors.white)),
+                                color: AppColor.white)),
                       ),
                       Text("Help you when you're recipo",
-                          style: TextStyle(color: Colors.white)),
+                          style: TextStyle(color: AppColor.white)),
                     ],
                   ),
                   Column(
@@ -59,7 +59,7 @@ class WelcomeScreen extends StatelessWidget {
                           onPressed: () {
                             showModalBottomSheet(
                               context: context,
-                              backgroundColor: Colors.white,
+                              backgroundColor: AppColor.white,
                               shape: const RoundedRectangleBorder(
                                   borderRadius: BorderRadius.only(
                                       topLeft: Radius.circular(20),
@@ -75,7 +75,7 @@ class WelcomeScreen extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(10)),
                             backgroundColor: AppColor.primarySoft,
                           ),
-                          child: Text('Get Started',
+                          child: const Text('Get Started',
                               style: TextStyle(
                                   color: AppColor.secondary,
                                   fontSize: 16,
@@ -92,7 +92,7 @@ class WelcomeScreen extends StatelessWidget {
                           onPressed: () {
                             showModalBottomSheet(
                               context: context,
-                              backgroundColor: Colors.white,
+                              backgroundColor: AppColor.white,
                               shape: const RoundedRectangleBorder(
                                   borderRadius: BorderRadius.only(
                                       topLeft: Radius.circular(20),
@@ -104,14 +104,15 @@ class WelcomeScreen extends StatelessWidget {
                             );
                           },
                           style: OutlinedButton.styleFrom(
-                            foregroundColor: Colors.white,
+                            foregroundColor: AppColor.white,
                             shape: RoundedRectangleBorder(
                                 borderRadius: BorderRadius.circular(10)),
                             side: BorderSide(
-                                color: AppColor.secondary.withOpacity(0.5),
+                                color:
+                                    AppColor.secondary.withValues(alpha: 0.5),
                                 width: 1),
                           ),
-                          child: Text('Log in',
+                          child: const Text('Log in',
                               style: TextStyle(
                                   color: AppColor.secondary,
                                   fontSize: 16,
@@ -127,26 +128,29 @@ class WelcomeScreen extends StatelessWidget {
                           text: TextSpan(
                             text: 'By joining recipo, you agree to our ',
                             style: TextStyle(
-                                color: Colors.white.withOpacity(0.6),
+                                color: AppColor.white.withValues(alpha: 0.6),
                                 height: 150 / 100),
                             children: [
                               TextSpan(
                                 text: 'Terms of service ',
                                 style: TextStyle(
-                                    color: Colors.white.withOpacity(0.6),
+                                    color:
+                                        AppColor.white.withValues(alpha: 0.6),
                                     fontWeight: FontWeight.w700,
                                     height: 150 / 100),
                               ),
                               TextSpan(
                                 text: 'and ',
                                 style: TextStyle(
-                                    color: Colors.white.withOpacity(0.6),
+                                    color:
+                                        AppColor.white.withValues(alpha: 0.6),
                                     height: 150 / 100),
                               ),
                               TextSpan(
                                 text: 'Privacy policy.',
                                 style: TextStyle(
-                                    color: Colors.white.withOpacity(0.6),
+                                    color:
+                                        AppColor.white.withValues(alpha: 0.6),
                                     fontWeight: FontWeight.w700,
                                     height: 150 / 100),
                               ),
